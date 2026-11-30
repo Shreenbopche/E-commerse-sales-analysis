@@ -146,6 +146,4 @@ The raw data is not included in this repository.
 
 MySQL, MySQL Workbench, Excel / PowerPoint.
 
-## Author
 
-**[Your name]** · [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
